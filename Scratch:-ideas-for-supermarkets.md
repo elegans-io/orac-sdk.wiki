@@ -1,6 +1,6 @@
 For supermarkets, recommenders must remind, and not much help discover new products, like in books and movies. In addition, a promotional message _must_ include items previously bought (unlike books...). 
 
-When there are not enough data to use NN or statistical cuts, a simple co-occurrence recommender might suffice, although with a workflow like the following --
+When there are not enough data to use NN, a simple LLR or even co-occurrence recommender might suffice, although with a workflow like the following --
 
 1. Products from different manufacturers or in different formats must be aggregated. For example, "Pampers 10kg", "Huggies 5kg" and "Pampers 5kg" must all appear as "diapers"
 2. Customers buy each product with different periods. For each product, we need to measure 1) the average period  for all customers and 2) the average period, if available, for each customer
